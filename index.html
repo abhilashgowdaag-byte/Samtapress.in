@@ -233,6 +233,14 @@ textarea{min-height:170px;resize:vertical;line-height:1.5}
 .law-item h3{font:700 19px var(--serif)}
 .law-item p{font-size:16px;color:var(--muted)}
 .law-item .case{font:600 13.5px var(--narrow);color:var(--ink);margin-top:4px}
+.acts-index{margin-top:20px;border-block:1px solid var(--rule);padding-block:14px}
+.acts-index summary{font:700 17px var(--sans);cursor:pointer}
+.acts-index>p{font-size:15px;color:var(--muted);margin-top:10px}
+.acts-index-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 40px;margin-top:16px}
+.acts-index h3{font:700 17px var(--serif);margin-bottom:6px}
+.acts-index ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.acts-index li{font:500 14px/1.5 var(--narrow)}
+.acts-index a{color:var(--blue)}
 
 /* verify page */
 .people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
@@ -269,7 +277,7 @@ html[lang="kn"] .tag{letter-spacing:.1em}
   .right,.right + .right{padding:12px 12px 12px 0;border-right:0;border-bottom:1px solid var(--rule)}
   .right:nth-child(even){padding-left:12px;border-left:1px solid var(--rule)}
   .grid3,.people{grid-template-columns:1fr}
-  .law-list,.never{grid-template-columns:1fr}
+  .law-list,.never,.acts-index-grid{grid-template-columns:1fr}
   footer.site .wrap{grid-template-columns:1fr 1fr}
   footer.site .wrap > :first-child{grid-column:1/-1}
 }
@@ -917,9 +925,73 @@ th{border-bottom-color:var(--n-divider)}
 <section class="page" id="p-laws" data-page="laws" hidden>
   <div class="wrap">
     <div class="row">
-      <span class="label blue">Laws library</span>
-      <h1 style="font:500 clamp(32px,4vw,46px)/1.1 var(--serif);margin-block:8px 10px">The laws behind your rights, in India, Asia and the world</h1>
-      <p class="dek">Criminal, property, corporate, data privacy and AI law, in plain words. General information, not legal advice. Our panel lawyer checks every article that relies on these laws.</p>
+      <span class="label blue">Public Samta Press law and Acts Index</span>
+      <h1 style="font:500 clamp(32px,4vw,46px)/1.1 var(--serif);margin-block:8px 10px">Public Samta Press law and Acts Index</h1>
+      <p class="dek">Browse laws in India, Asia and the world, with links to official legislation and treaty sources. The summaries below are general information, not legal advice; check the current text and amendments for your situation.</p>
+      <details class="acts-index">
+        <summary>Open the official source index</summary>
+        <p>Each entry links to an official legal text or government legislation database. Some sources are search portals or publish the law only in the jurisdiction’s official language.</p>
+        <div class="acts-index-grid">
+          <div><h3>India</h3><ul>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Bharatiya+Nyaya+Sanhita%2C+2023" target="_blank" rel="noopener noreferrer">Bharatiya Nyaya Sanhita, 2023 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Bharatiya+Nagarik+Suraksha+Sanhita%2C+2023" target="_blank" rel="noopener noreferrer">Bharatiya Nagarik Suraksha Sanhita, 2023 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Bharatiya+Sakshya+Adhiniyam%2C+2023" target="_blank" rel="noopener noreferrer">Bharatiya Sakshya Adhiniyam, 2023 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Indian+Penal+Code%2C+1860" target="_blank" rel="noopener noreferrer">Indian Penal Code, 1860 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Code+of+Criminal+Procedure%2C+1973" target="_blank" rel="noopener noreferrer">Code of Criminal Procedure, 1973 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Indian+Evidence+Act%2C+1872" target="_blank" rel="noopener noreferrer">Indian Evidence Act, 1872 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Information+Technology+Act%2C+2000" target="_blank" rel="noopener noreferrer">Information Technology Act, 2000 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Digital+Personal+Data+Protection+Act%2C+2023" target="_blank" rel="noopener noreferrer">Digital Personal Data Protection Act, 2023 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Right+to+Information+Act%2C+2005" target="_blank" rel="noopener noreferrer">Right to Information Act, 2005 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Consumer+Protection+Act%2C+2019" target="_blank" rel="noopener noreferrer">Consumer Protection Act, 2019 — India Code ↗</a></li>
+            <li><a href="https://www.rbi.org.in/" target="_blank" rel="noopener noreferrer">RBI directions and notifications — Reserve Bank of India ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Transfer+of+Property+Act%2C+1882" target="_blank" rel="noopener noreferrer">Transfer of Property Act, 1882 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Registration+Act%2C+1908" target="_blank" rel="noopener noreferrer">Registration Act, 1908 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Hindu+Succession+Act%2C+1956" target="_blank" rel="noopener noreferrer">Hindu Succession Act, 1956 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Partition+Act%2C+1893" target="_blank" rel="noopener noreferrer">Partition Act, 1893 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Specific+Relief+Act%2C+1963" target="_blank" rel="noopener noreferrer">Specific Relief Act, 1963 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Real+Estate+Regulation+and+Development+Act%2C+2016" target="_blank" rel="noopener noreferrer">Real Estate (Regulation and Development) Act, 2016 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Limitation+Act%2C+1963" target="_blank" rel="noopener noreferrer">Limitation Act, 1963 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Companies+Act%2C+2013" target="_blank" rel="noopener noreferrer">Companies Act, 2013 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Limited+Liability+Partnership+Act%2C+2008" target="_blank" rel="noopener noreferrer">Limited Liability Partnership Act, 2008 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Insolvency+and+Bankruptcy+Code%2C+2016" target="_blank" rel="noopener noreferrer">Insolvency and Bankruptcy Code, 2016 — India Code ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Micro%2C+Small+and+Medium+Enterprises+Development+Act%2C+2006" target="_blank" rel="noopener noreferrer">MSMED Act, 2006 — India Code ↗</a></li>
+            <li><a href="https://cbic-gst.gov.in/" target="_blank" rel="noopener noreferrer">Central and State GST legislation — CBIC GST portal ↗</a></li>
+            <li><a href="https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Competition+Act%2C+2002" target="_blank" rel="noopener noreferrer">Competition Act, 2002 — India Code ↗</a></li>
+          </ul></div>
+          <div><h3>Canada, United States, United Kingdom</h3><ul>
+            <li><a href="https://laws-lois.justice.gc.ca/eng/Const/page-12.html" target="_blank" rel="noopener noreferrer">Canadian Charter of Rights and Freedoms — Justice Laws ↗</a></li>
+            <li><a href="https://laws-lois.justice.gc.ca/eng/acts/P-8.6/" target="_blank" rel="noopener noreferrer">PIPEDA — Justice Laws ↗</a></li>
+            <li><a href="https://constitution.congress.gov/constitution/" target="_blank" rel="noopener noreferrer">United States Constitution — Congress ↗</a></li>
+            <li><a href="https://uscode.house.gov/" target="_blank" rel="noopener noreferrer">Freedom of Information Act — U.S. Code ↗</a></li>
+            <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1798.100.&lawCode=CIV" target="_blank" rel="noopener noreferrer">California Consumer Privacy Act — California Legislative Information ↗</a></li>
+            <li><a href="https://www.legislation.gov.uk/ukpga/1998/42/contents" target="_blank" rel="noopener noreferrer">Human Rights Act 1998 — legislation.gov.uk ↗</a></li>
+            <li><a href="https://www.legislation.gov.uk/ukpga/2018/12/contents" target="_blank" rel="noopener noreferrer">Data Protection Act 2018 — legislation.gov.uk ↗</a></li>
+            <li><a href="https://www.legislation.gov.uk/ukpga/2000/36/contents" target="_blank" rel="noopener noreferrer">Freedom of Information Act 2000 — legislation.gov.uk ↗</a></li>
+            <li><a href="https://www.legislation.gov.uk/eur/2016/679/contents" target="_blank" rel="noopener noreferrer">UK GDPR — legislation.gov.uk ↗</a></li>
+          </ul></div>
+          <div><h3>South Africa and Russia</h3><ul>
+            <li><a href="https://www.gov.za/documents/constitution/constitution-republic-south-africa-1996-1" target="_blank" rel="noopener noreferrer">Constitution of South Africa — gov.za ↗</a></li>
+            <li><a href="https://www.gov.za/documents/protection-personal-information-act" target="_blank" rel="noopener noreferrer">Protection of Personal Information Act — gov.za ↗</a></li>
+            <li><a href="https://www.gov.za/documents/promotion-access-information-act" target="_blank" rel="noopener noreferrer">Promotion of Access to Information Act — gov.za ↗</a></li>
+            <li><a href="https://publication.pravo.gov.ru/" target="_blank" rel="noopener noreferrer">Russian Constitution and Federal Law 152-FZ — Official Publication of Legal Acts ↗</a></li>
+          </ul></div>
+          <div><h3>Asia</h3><ul>
+            <li><a href="https://sso.agc.gov.sg/Act/PDPA2012" target="_blank" rel="noopener noreferrer">Personal Data Protection Act 2012 (Singapore) — Singapore Statutes Online ↗</a></li>
+            <li><a href="https://www.gov.cn/xinwen/2021-08/20/content_5632486.htm" target="_blank" rel="noopener noreferrer">Personal Information Protection Law (China) — State Council ↗</a></li>
+            <li><a href="https://laws.e-gov.go.jp/law/415AC0000000057" target="_blank" rel="noopener noreferrer">Act on the Protection of Personal Information (Japan) — e-Gov Laws ↗</a></li>
+            <li><a href="https://www.law.go.kr/LSW/eng/engMain.do" target="_blank" rel="noopener noreferrer">Personal Information Protection Act (South Korea) — Korea Law Information Center ↗</a></li>
+            <li><a href="https://documents.gov.lk/view/acts/acts.html" target="_blank" rel="noopener noreferrer">Personal Data Protection Act No. 9 of 2022 (Sri Lanka) — Government Acts ↗</a></li>
+            <li><a href="https://ratchakitcha.soc.go.th/" target="_blank" rel="noopener noreferrer">Personal Data Protection Act (Thailand) — Royal Gazette ↗</a></li>
+            <li><a href="https://peraturan.bpk.go.id/" target="_blank" rel="noopener noreferrer">Personal Data Protection Law No. 27 of 2022 (Indonesia) — BPK Regulations Database ↗</a></li>
+          </ul></div>
+          <div><h3>Treaties and European Union</h3><ul>
+            <li><a href="https://www.un.org/en/about-us/universal-declaration-of-human-rights" target="_blank" rel="noopener noreferrer">Universal Declaration of Human Rights — United Nations ↗</a></li>
+            <li><a href="https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights" target="_blank" rel="noopener noreferrer">International Covenant on Civil and Political Rights — OHCHR ↗</a></li>
+            <li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng" target="_blank" rel="noopener noreferrer">General Data Protection Regulation — EUR-Lex ↗</a></li>
+            <li><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng" target="_blank" rel="noopener noreferrer">European Union Artificial Intelligence Act — EUR-Lex ↗</a></li>
+          </ul></div>
+        </div>
+      </details>
       <div class="tabs" role="group" aria-label="Show laws from">
         <button type="button" data-g="all" aria-pressed="true">All</button><button type="button" data-g="india" aria-pressed="false">India</button><button type="button" data-g="property" aria-pressed="false">Property</button><button type="button" data-g="corporate" aria-pressed="false">Corporate</button><button type="button" data-g="world" aria-pressed="false">World</button><button type="button" data-g="asia" aria-pressed="false">Asia</button><button type="button" data-g="intl" aria-pressed="false">Treaties and AI</button>
       </div>
